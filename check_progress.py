@@ -1,7 +1,7 @@
 """
 Check what progress was made in the graph population.
 """
-from get_graph_db import get_graph_db
+from get_graph_db import get_graph_db, graph_session
 
 def check_progress():
     """Check what data exists in Neo4j."""
@@ -10,7 +10,7 @@ def check_progress():
         print("Could not connect to Neo4j. Please start Neo4j first.")
         return
     
-    with driver.session() as session:
+    with graph_session(driver) as session:
         # Count nodes
         node_result = session.run("MATCH (n) RETURN count(n) as count")
         node_count = node_result.single()["count"]

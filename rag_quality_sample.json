@@ -1,0 +1,136 @@
+{
+  "vector_rag": {
+    "faithfulness": 0.32,
+    "factual_correctness": 0.2,
+    "context_relevance": 0.6940000000000001,
+    "answer_relevance": 0.426
+  },
+  "graph_rag": {
+    "faithfulness": 0.36,
+    "factual_correctness": 0.4,
+    "context_relevance": 0.38,
+    "answer_relevance": 0.4
+  },
+  "meta": {
+    "test_set": "evaluation/data/autism_qa_test_set.json",
+    "queries_evaluated": 5,
+    "vector_top_k": 5
+  },
+  "per_item": [
+    {
+      "id": "q001",
+      "question": "What is the primary diagnostic criterion for autism spectrum disorder according to DSM-5?",
+      "ground_truth": "Both social communication deficits AND restricted, repetitive behaviors",
+      "vector": {
+        "answer": "According to the provided context, the primary diagnostic criterion for autism spectrum disorder (ASD) according to DSM-5 involves a set of core features covering three main areas: \n\n1. Social interaction\n2. Communication\n3. Restricted, repetitive, or sensory behaviors.\n\nThese features are to be identified by trained clinicians and are considered to be reliably identifiable.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "According to the DSM-5, the primary diagnostic criterion for autism spectrum disorder is not explicitly mentioned in the provided knowledge graph. However, the relationship context mentions that the DSM-5 has been directed towards making an accurate diagnosis of the diseases based on uniform (specified) criteria, and it is related to the ICD-11. This implies that the DSM-5 uses specific criteria for diagnosing autism spectrum disorder, but the exact criteria are not specified in the provided knowledge graph.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      }
+    },
+    {
+      "id": "q002",
+      "question": "Which age range is considered critical for early autism diagnosis?",
+      "ground_truth": "2 to 4 years",
+      "vector": {
+        "answer": "According to the context, a diagnosis of autism can be reliably made at between 2 and 3 years of age.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The age range considered critical for early autism diagnosis is not explicitly mentioned in the provided knowledge graph. However, the context of the relationship between \"autism diagnosis\" and \"diagnosis\" suggests that thorough consideration of medical history, physical and neurological examination, psychiatric examination, and auxiliary examinations is necessary for diagnosis. \n\nThis implies that early diagnosis is crucial, but the specific age range is not specified. Nevertheless, the importance of early intervention and monitoring is mentioned in the context of \"broader range of ASD\" diagnosis, suggesting that early detection and continued observation may be necessary.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      }
+    },
+    {
+      "id": "q003",
+      "question": "Which of the following is a core symptom of autism spectrum disorder?",
+      "ground_truth": "Impaired social interaction",
+      "vector": {
+        "answer": "According to the context, the two core symptom domains of autism spectrum disorder are:\n\n1. Impaired social-communication\n2. The presence of restricted or repetitive patterns of behaviors and interests.\n\nSo, the correct answer is: Impaired social-communication and the presence of restricted or repetitive patterns of behaviors and interests.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.0
+        }
+      },
+      "graph": {
+        "answer": "The core symptoms of autism spectrum disorder (ASD) may vary in four ways: 1) qualitative differences; 2) quantitative differences; 3) differences in the extent to which symptoms result in clinical impairment in day-to-day functioning; and 4) differences in how these symptoms cluster together in broad domains.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      }
+    },
+    {
+      "id": "q004",
+      "question": "What does ADOS stand for?",
+      "ground_truth": "Autism Diagnostic Observation Schedule",
+      "vector": {
+        "answer": "I'm not aware of any information about ADOS in the given context.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      },
+      "graph": {
+        "answer": "ADOS stands for Autism Diagnostic Observation Schedule.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q005",
+      "question": "Which intervention is most commonly used to improve social skills in children with autism?",
+      "ground_truth": "Behavioral therapy",
+      "vector": {
+        "answer": "Based on the provided context, the intervention most commonly used to improve social skills in children with autism is Social Skills Training (SST) programs. It is mentioned that moderate evidence of benefit exists for social skills training programs.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.67,
+          "answer_relevance": 0.33
+        }
+      },
+      "graph": {
+        "answer": "Social skills training is the most commonly used intervention to improve social skills in children with autism. This is supported by research that has shown the effectiveness of social skills training for children with autism spectrum disorder. Social skills training is a type of intervention that focuses on teaching children with autism the skills they need to interact with others, such as communication, social interaction, and emotional regulation. It has been found to be an effective treatment for autism, particularly when implemented early in a child's life.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    }
+  ]
+}

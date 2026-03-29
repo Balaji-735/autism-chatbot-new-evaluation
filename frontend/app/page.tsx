@@ -6,16 +6,49 @@ import { Textarea } from "@/components/ui/textarea"
 import { queryRAG, queryGraphRAG, type QueryResponse, type Source, getPdfUrl } from "@/lib/api"
 import { Send, Loader2, Network, Database, FileText, ExternalLink } from "lucide-react"
 
-// Helper to format response text
+// Helper to format response text with proper bullet point handling
 const formatResponse = (text: string) => {
-  return text.split('\n\n').map((para, idx) => {
-    if (!para.trim()) return null
-    return (
-      <p key={idx} className="mb-3 last:mb-0 leading-relaxed">
-        {para}
-      </p>
-    )
-  }).filter(Boolean)
+  const lines = text.split('\n')
+  const elements: React.ReactNode[] = []
+  let currentList: string[] = []
+  let keyIndex = 0
+
+  const flushList = () => {
+    if (currentList.length > 0) {
+      elements.push(
+        <ul key={`list-${keyIndex++}`} className="list-disc list-inside mb-3 space-y-1">
+          {currentList.map((item, i) => (
+            <li key={i} className="leading-relaxed">{item}</li>
+          ))}
+        </ul>
+      )
+      currentList = []
+    }
+  }
+
+  for (const line of lines) {
+    const trimmedLine = line.trim()
+    if (!trimmedLine) {
+      flushList()
+      continue
+    }
+
+    // Check if line is a bullet point (starts with *, -, or •)
+    const bulletMatch = trimmedLine.match(/^[\*\-•]\s+(.+)$/)
+    if (bulletMatch) {
+      currentList.push(bulletMatch[1])
+    } else {
+      flushList()
+      elements.push(
+        <p key={`para-${keyIndex++}`} className="mb-3 last:mb-0 leading-relaxed">
+          {trimmedLine}
+        </p>
+      )
+    }
+  }
+
+  flushList() // Flush any remaining list items
+  return elements
 }
 
 export default function Home() {

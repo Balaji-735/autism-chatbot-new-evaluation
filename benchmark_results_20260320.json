@@ -1,0 +1,19 @@
+{
+  "vector_rag": {
+    "MRR@5": 0.2945,
+    "Recall@10": 0.51,
+    "Median Latency (ms)": 32.15115002240054,
+    "p95 Latency (ms)": 54.05655495706014
+  },
+  "graph_rag": {
+    "MRR@5": 0.03333333333333333,
+    "Recall@10": 0.28,
+    "Median Latency (ms)": 7109.672900027363,
+    "p95 Latency (ms)": 14520.102664997103
+  },
+  "meta": {
+    "queries_evaluated": 100,
+    "top_k": 10,
+    "entity_extraction_model_used": true
+  }
+}

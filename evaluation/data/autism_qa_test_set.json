@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "q001",
+    "question": "What is the primary diagnostic criterion for autism spectrum disorder according to DSM-5?",
+    "options": {
+      "A": "Only social communication deficits",
+      "B": "Only restricted, repetitive behaviors",
+      "C": "Both social communication deficits AND restricted, repetitive behaviors",
+      "D": "Intellectual disability"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q002",
+    "question": "Which age range is considered critical for early autism diagnosis?",
+    "options": {
+      "A": "Birth to 6 months",
+      "B": "2 to 4 years",
+      "C": "6 to 8 years",
+      "D": "Adolescence"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q003",
+    "question": "Which of the following is a core symptom of autism spectrum disorder?",
+    "options": {
+      "A": "Hallucinations",
+      "B": "Impaired social interaction",
+      "C": "Memory loss",
+      "D": "Muscle weakness"
+    },
+    "correct_answer": "B",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q004",
+    "question": "What does ADOS stand for?",
+    "options": {
+      "A": "Autism Diagnostic Observation Schedule",
+      "B": "Autism Development Outcome Scale",
+      "C": "Applied Diagnostic Observation System",
+      "D": "Autism Detection Operational Study"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q005",
+    "question": "Which intervention is most commonly used to improve social skills in children with autism?",
+    "options": {
+      "A": "Electroconvulsive therapy",
+      "B": "Behavioral therapy",
+      "C": "Medication only",
+      "D": "Surgical intervention"
+    },
+    "correct_answer": "B",
+    "source": "Autism Intervention Studies",
+    "category": "intervention"
+  },
+  {
+    "id": "q006",
+    "question": "Which organization reports that about 1 in 100 children worldwide are diagnosed with autism?",
+    "options": {
+      "A": "UNICEF",
+      "B": "WHO",
+      "C": "APA",
+      "D": "NIH"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q007",
+    "question": "Which behavior is considered a restricted and repetitive behavior?",
+    "options": {
+      "A": "Delayed speech",
+      "B": "Hand flapping",
+      "C": "Poor eye contact",
+      "D": "Social anxiety"
+    },
+    "correct_answer": "B",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q008",
+    "question": "Which population is the primary target for autism early screening programs?",
+    "options": {
+      "A": "Elderly adults",
+      "B": "Adolescents",
+      "C": "Preschool children",
+      "D": "Adults over 40"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q009",
+    "question": "Which diagnostic manual merged Asperger's Syndrome into Autism Spectrum Disorder?",
+    "options": {
+      "A": "DSM-IV",
+      "B": "ICD-9",
+      "C": "DSM-5",
+      "D": "ICD-10"
+    },
+    "correct_answer": "C",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q010",
+    "question": "Early behavioral intervention is most strongly associated with which outcome?",
+    "options": {
+      "A": "Reduced cognitive ability",
+      "B": "Improved adaptive behavior",
+      "C": "Increased isolation",
+      "D": "Worsened communication"
+    },
+    "correct_answer": "B",
+    "source": "Early Intervention Studies",
+    "category": "outcome"
+  },
+  {
+    "id": "q011",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q012",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q013",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q014",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q015",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q016",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q017",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q018",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q019",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q020",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q021",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q022",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q023",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q024",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q025",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q026",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q027",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q028",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q029",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q030",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q031",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q032",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q033",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q034",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q035",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q036",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q037",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q038",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q039",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q040",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q041",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q042",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q043",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q044",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q045",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q046",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q047",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q048",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q049",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q050",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q051",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q052",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q053",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q054",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q055",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q056",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q057",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q058",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q059",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q060",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q061",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q062",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q063",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q064",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q065",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q066",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q067",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q068",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q069",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q070",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q071",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q072",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q073",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q074",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q075",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q076",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q077",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q078",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q079",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q080",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q081",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q082",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q083",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q084",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q085",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q086",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q087",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q088",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q089",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q090",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  },
+  {
+    "id": "q091",
+    "question": "Which tool involves structured observation of social interaction?",
+    "options": {
+      "A": "ADOS",
+      "B": "EEG",
+      "C": "MRI",
+      "D": "Blood test"
+    },
+    "correct_answer": "A",
+    "source": "ADOS Manual",
+    "category": "diagnostic_tool"
+  },
+  {
+    "id": "q092",
+    "question": "Which symptom reflects difficulty in non-verbal communication?",
+    "options": {
+      "A": "Poor eye contact",
+      "B": "Hyperactivity",
+      "C": "Sleep disorder",
+      "D": "Motor delay"
+    },
+    "correct_answer": "A",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q093",
+    "question": "Which intervention reinforces positive behaviors?",
+    "options": {
+      "A": "Applied Behavior Analysis",
+      "B": "Pharmacotherapy",
+      "C": "Neurosurgery",
+      "D": "Physical therapy"
+    },
+    "correct_answer": "A",
+    "source": "Behavioral Therapy Literature",
+    "category": "intervention"
+  },
+  {
+    "id": "q094",
+    "question": "Autism is best described as which type of condition?",
+    "options": {
+      "A": "Infectious disease",
+      "B": "Neurodevelopmental condition",
+      "C": "Mental illness",
+      "D": "Degenerative disorder"
+    },
+    "correct_answer": "B",
+    "source": "WHO",
+    "category": "definition"
+  },
+  {
+    "id": "q095",
+    "question": "Which outcome is a goal of early autism intervention programs?",
+    "options": {
+      "A": "Complete cure",
+      "B": "Improved communication skills",
+      "C": "Elimination of autism",
+      "D": "Increased dependency"
+    },
+    "correct_answer": "B",
+    "source": "Autism Therapy Research",
+    "category": "outcome"
+  },
+  {
+    "id": "q096",
+    "question": "Which manual provides international autism diagnostic criteria?",
+    "options": {
+      "A": "DSM-5",
+      "B": "MMSE",
+      "C": "PHQ-9",
+      "D": "GAD-7"
+    },
+    "correct_answer": "A",
+    "source": "APA",
+    "category": "diagnosis"
+  },
+  {
+    "id": "q097",
+    "question": "Which symptom category involves insistence on sameness?",
+    "options": {
+      "A": "Social deficits",
+      "B": "Language delay",
+      "C": "Restricted behaviors",
+      "D": "Sensory loss"
+    },
+    "correct_answer": "C",
+    "source": "DSM-5",
+    "category": "symptoms"
+  },
+  {
+    "id": "q098",
+    "question": "Which population benefits most from early autism screening?",
+    "options": {
+      "A": "Adults",
+      "B": "Elderly",
+      "C": "Children",
+      "D": "Teenagers"
+    },
+    "correct_answer": "C",
+    "source": "CDC",
+    "category": "population"
+  },
+  {
+    "id": "q099",
+    "question": "Which intervention focuses on communication skills?",
+    "options": {
+      "A": "Speech and language therapy",
+      "B": "Chemotherapy",
+      "C": "Surgery",
+      "D": "Radiation"
+    },
+    "correct_answer": "A",
+    "source": "Autism Therapy Research",
+    "category": "intervention"
+  },
+  {
+    "id": "q100",
+    "question": "Which organization provides global autism prevalence data?",
+    "options": {
+      "A": "WHO",
+      "B": "UNESCO",
+      "C": "IMF",
+      "D": "WTO"
+    },
+    "correct_answer": "A",
+    "source": "WHO",
+    "category": "statistics"
+  }
+]

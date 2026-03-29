@@ -2,10 +2,10 @@
 Graph RAG query system using Neo4j knowledge graph.
 """
 import re
-from typing import List, Dict, Tuple, Optional
+from typing import Any, List, Dict, Tuple, Optional
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
-from get_graph_db import get_graph_db
+from get_graph_db import graph_session, get_graph_db
 from entity_extraction import extract_entities_hybrid
 from get_embedding_function import get_embedding_function
 from urllib.parse import quote
@@ -26,82 +26,113 @@ def find_entities_in_query(query: str, model: ChatOpenAI) -> List[str]:
     return [e["name"] for e in entities]
 
 
+def _semantic_scan_batch_size() -> int:
+    raw = os.getenv("GRAPH_SEMANTIC_SCAN_BATCH", "80")
+    try:
+        return max(25, min(200, int(raw)))
+    except ValueError:
+        return 80
+
+
+def _semantic_scan_max_rels() -> int:
+    raw = os.getenv("GRAPH_SEMANTIC_SCAN_MAX", "400")
+    try:
+        return max(50, min(2000, int(raw)))
+    except ValueError:
+        return 400
+
+
 def semantic_search_relationships(driver, query_text: str, query_embedding: List[float], limit: int = 30) -> List[Dict]:
     """
     Perform semantic search on relationship contexts using embeddings.
     This allows Graph RAG to find relevant relationships even without exact entity matches.
+
+    Over Neo4j HTTP Query API, fetching many wide rows in one call often causes IncompleteRead /
+    timeouts. Relationships are scanned in smaller SKIP/LIMIT batches (see GRAPH_SEMANTIC_SCAN_BATCH).
     """
-    relationships = []
-    
-    with driver.session() as session:
-        # Get all relationships with meaningful context
-        query = """
-        MATCH (source:Entity)-[r]->(target:Entity)
-        WHERE r.context IS NOT NULL AND r.context <> '' AND size(r.context) > 20
-        RETURN source.name as source, 
-               target.name as target,
-               type(r) as relationship_type,
-               r.context as context,
-               r.confidence as confidence,
-               r.source_doc as source_doc,
-               r.source_page as page,
-               r.count as count
-        LIMIT 500
-        """
-        
-        try:
-            result = session.run(query)
-            all_rels = []
-            for record in result:
-                all_rels.append({
-                    "source": record["source"],
-                    "target": record["target"],
-                    "relationship_type": record["relationship_type"],
-                    "context": record.get("context", ""),
-                    "confidence": record.get("confidence", "MEDIUM"),
-                    "source_doc": record.get("source_doc", ""),
-                    "page": record.get("page", 0),
-                    "count": record.get("count", 1)
-                })
-            
-            if not all_rels:
-                return []
-            
-            # Compute embeddings for all relationship contexts
-            embedding_func = get_embedding_function()
-            contexts = [rel["context"] for rel in all_rels]
-            context_embeddings = embedding_func.embed_documents(contexts)
-            
-            # Compute cosine similarity between query and each context
-            query_embedding_np = np.array(query_embedding)
-            similarities = []
-            
-            for i, context_emb in enumerate(context_embeddings):
-                context_emb_np = np.array(context_emb)
-                # Cosine similarity
-                dot_product = np.dot(query_embedding_np, context_emb_np)
-                norm_product = np.linalg.norm(query_embedding_np) * np.linalg.norm(context_emb_np)
-                if norm_product > 0:
-                    similarity = dot_product / norm_product
-                    # Convert to distance (lower is better, like Vector RAG)
-                    distance = 1 - similarity
-                    similarities.append((distance, i))
-                else:
-                    similarities.append((1.0, i))  # Max distance if no similarity
-            
-            # Sort by similarity (lowest distance = most similar)
-            similarities.sort(key=lambda x: x[0])
-            
-            # Return top relationships
-            for distance, idx in similarities[:limit]:
-                rel = all_rels[idx].copy()
-                rel["semantic_score"] = distance  # Store semantic distance
-                relationships.append(rel)
-                
-        except Exception as e:
-            print(f"Error in semantic search: {e}")
-            return []
-    
+    relationships: List[Dict] = []
+
+    batch = _semantic_scan_batch_size()
+    max_scan = _semantic_scan_max_rels()
+    # Stable order so SKIP/LIMIT paging does not duplicate or skip rows when the graph is static.
+    paged_query = """
+    MATCH (source:Entity)-[r]->(target:Entity)
+    WHERE r.context IS NOT NULL AND r.context <> '' AND size(r.context) > 20
+    WITH r, source, target
+    ORDER BY coalesce(r.count, 0) DESC, size(r.context) DESC
+    SKIP $skip LIMIT $limit
+    RETURN source.name as source,
+           target.name as target,
+           type(r) as relationship_type,
+           r.context as context,
+           r.confidence as confidence,
+           r.source_doc as source_doc,
+           r.source_page as page,
+           r.count as count
+    """
+
+    all_rels: List[Dict] = []
+    try:
+        with graph_session(driver) as session:
+            skip = 0
+            while len(all_rels) < max_scan:
+                result = session.run(paged_query, {"skip": skip, "limit": batch})
+                batch_rows = []
+                for record in result:
+                    batch_rows.append(
+                        {
+                            "source": record["source"],
+                            "target": record["target"],
+                            "relationship_type": record["relationship_type"],
+                            "context": record.get("context", ""),
+                            "confidence": record.get("confidence", "MEDIUM"),
+                            "source_doc": record.get("source_doc", ""),
+                            "page": record.get("page", 0),
+                            "count": record.get("count", 1),
+                        }
+                    )
+                if not batch_rows:
+                    break
+                all_rels.extend(batch_rows)
+                skip += len(batch_rows)
+                if len(batch_rows) < batch:
+                    break
+    except Exception as e:
+        print(f"Error in semantic search: {e}")
+        return []
+
+    if not all_rels:
+        return []
+
+    try:
+        embedding_func = get_embedding_function()
+        contexts = [rel["context"] for rel in all_rels]
+        context_embeddings = embedding_func.embed_documents(contexts)
+
+        query_embedding_np = np.array(query_embedding)
+        similarities = []
+
+        for i, context_emb in enumerate(context_embeddings):
+            context_emb_np = np.array(context_emb)
+            dot_product = np.dot(query_embedding_np, context_emb_np)
+            norm_product = np.linalg.norm(query_embedding_np) * np.linalg.norm(context_emb_np)
+            if norm_product > 0:
+                similarity = dot_product / norm_product
+                distance = 1 - similarity
+                similarities.append((distance, i))
+            else:
+                similarities.append((1.0, i))
+
+        similarities.sort(key=lambda x: x[0])
+
+        for distance, idx in similarities[:limit]:
+            rel = all_rels[idx].copy()
+            rel["semantic_score"] = distance
+            relationships.append(rel)
+    except Exception as e:
+        print(f"Error in semantic search (embedding ranking): {e}")
+        return []
+
     return relationships
 
 
@@ -130,7 +161,7 @@ def query_graph_for_entities(driver, entity_names: List[str], max_hops: int = 2,
         "paths": []
     }
     
-    with driver.session() as session:
+    with graph_session(driver) as session:
         # Find entities matching query terms (case-insensitive)
         found_entities = []
         
@@ -450,16 +481,76 @@ def build_graph_context(graph_results: Dict, query_keywords: List[str] = None) -
     return "\n".join(context_parts)
 
 
-def query_graph_rag(query_text: str, model: ChatOpenAI, driver, return_metrics: bool = False) -> Tuple[str, List[Dict], Optional[Dict]]:
+def build_hybrid_context_display(vector_text: str, graph_text: str) -> str:
+    """Format vector + graph blocks the same way as in the hybrid RAG prompt (for eval / debugging)."""
+    v = (vector_text or "").strip()
+    g = (graph_text or "").strip()
+    v_block = v if v else "(No matching passages from the document index.)"
+    g_block = g if g else "(No knowledge-graph matches for this query.)"
+    return (
+        "## Retrieved document passages (vector search)\n"
+        f"{v_block}\n\n"
+        "## Knowledge graph\n"
+        f"{g_block}"
+    )
+
+
+def _hybrid_vector_passages(vector_db: Any, query_text: str, k: int = 3) -> Tuple[str, List[Dict]]:
+    """Top-k Chroma chunks as markdown + API-style source entries (metadata includes type=vector_chunk)."""
+    if vector_db is None:
+        return "", []
+    try:
+        results = vector_db.similarity_search_with_score(query_text, k=k)
+    except Exception as e:
+        print(f"Warning: Hybrid vector retrieval failed: {e}")
+        return "", []
+    if not results:
+        return "", []
+    parts: List[str] = []
+    sources: List[Dict] = []
+    for i, (doc, score) in enumerate(results, start=1):
+        text = doc.page_content or ""
+        parts.append(f"### Passage {i}\n{text}")
+        source_path = (doc.metadata or {}).get("source", "") if doc.metadata else ""
+        pdf_url = None
+        filename = None
+        if source_path:
+            pdf_url = f"/api/pdf?file={quote(source_path)}"
+            filename = os.path.basename(source_path)
+        md = dict(doc.metadata) if doc.metadata else {}
+        md["type"] = "vector_chunk"
+        sources.append(
+            {
+                "content": text[:200] + "..." if len(text) > 200 else text,
+                "score": float(score),
+                "metadata": md,
+                "pdf_url": pdf_url,
+                "filename": filename,
+            }
+        )
+    return "\n\n".join(parts), sources
+
+
+def query_graph_rag(
+    query_text: str,
+    model: ChatOpenAI,
+    driver,
+    return_metrics: bool = False,
+    vector_db: Any = None,
+    vector_top_k: int = 3,
+) -> Tuple[str, List[Dict], Optional[Dict]]:
     """
-    Query the Graph RAG system.
-    
+    Hybrid Graph + Vector RAG when ``vector_db`` is provided (e.g. Chroma): top ``vector_top_k``
+    document passages are combined with knowledge-graph context for one LLM call.
+
     Args:
         query_text: User query
         model: LLM model for answer generation
         driver: Neo4j driver
         return_metrics: Whether to return performance metrics
-    
+        vector_db: Optional LangChain vector store (e.g. Chroma). If None, graph-only (legacy).
+        vector_top_k: Number of vector chunks to merge (default 3).
+
     Returns:
         Tuple of (answer, sources, metrics)
     """
@@ -528,70 +619,59 @@ def query_graph_rag(query_text: str, model: ChatOpenAI, driver, return_metrics: 
     
     # Step 3: Build context from graph (pass keywords for relevance scoring)
     graph_context = build_graph_context(graph_results, query_keywords=keywords)
-    
-    if not graph_context.strip():
-        # No graph results found
-        answer = "I couldn't find relevant information in the knowledge graph for your query. Please try rephrasing your question or using more specific terms."
+
+    # Step 3.5: Vector passages (hybrid) — top-k chunks from the same index as Vector RAG
+    vector_context_body, vector_sources = _hybrid_vector_passages(vector_db, query_text, k=vector_top_k)
+    combined_context = build_hybrid_context_display(vector_context_body, graph_context)
+
+    if not graph_context.strip() and not vector_context_body.strip():
+        answer = (
+            "I couldn't find relevant information in the knowledge graph or document index for your query. "
+            "Please try rephrasing your question or using more specific terms."
+        )
         sources = []
         query_time = time.time() - start_time
-        
+
         if return_metrics:
             return answer, sources, {"response_time": query_time}
         return answer, sources
-    
-    # Step 4: Generate answer using LLM
-    prompt_template = ChatPromptTemplate.from_template("""
-You are an expert assistant answering questions about autism research. Use the knowledge graph information below to provide a direct, clear, and comprehensive answer to the user's question.
 
-Knowledge graph information:
-{graph_context}
+    # Step 4: Generate answer using LLM (vector + graph context together)
+    prompt_template = ChatPromptTemplate.from_template("""
+You are an expert assistant answering questions about autism research. You are given (1) retrieved passages from the document index and (2) structured knowledge-graph information. Use BOTH sources together to give a direct, clear, and comprehensive answer.
+
+{combined_context}
 
 ---
 
 Question: {question}
 
 CRITICAL INSTRUCTIONS:
-1. READ THE RELATIONSHIP CONTEXT FIELDS CAREFULLY - They contain actual text from research papers with the detailed information you need.
+1. Use BOTH the vector passages and the graph section when they contain relevant information. Prefer agreement between them; if they conflict, favor the more specific evidence.
 
-2. DO NOT mention source file names, article titles, author names, or PDF filenames in your answer. The sources are already displayed separately, so do not cite them in the text.
+2. READ THE GRAPH RELATIONSHIP CONTEXT FIELDS CAREFULLY — they contain text from research papers.
 
-3. DO NOT say "the graph does not provide information" or "no information available" if you see ANY relevant relationships or context. The relationship contexts ARE the information.
+3. DO NOT mention source file names, article titles, author names, or PDF filenames in your answer.
 
-4. For questions about "cure", "treatment", "therapy", etc.:
-   - Look for relationships where the context mentions these terms
-   - If you see "cure for autism" or "cannot be cured" or "no cure" in ANY relationship context, use that information
-   - Quote or paraphrase the context directly in your answer (without mentioning source names)
+4. DO NOT say nothing is available if EITHER section contains relevant material.
 
-5. Answer the question directly using the relationship contexts:
-   - If a relationship context says "autism cannot be cured", state that directly
-   - If a relationship context mentions "medical model places emphasis on cure", include that information
-   - Use the actual text from relationship contexts, not just entity names
-   - Present the information as facts, not as "from [source name]"
+5. For prevalence, numbers, or statistics: extract exact figures from whichever source provides them.
 
-6. For questions about prevalence, numbers, or statistics:
-   - Extract exact numbers, percentages, ratios from relationship contexts
-   - Include these exact statistics in your answer
-   - Do NOT say "not specified" if you see ANY numbers in the contexts
+6. Present information as plain facts, not as "the graph shows" or "the passage says" — state the facts directly.
 
-7. Synthesize information from multiple relationships to provide a complete answer.
-
-8. Present information as facts directly from the research, not as "the graph shows" or "according to [source]" - just state the information directly.
-
-9. If the relationship contexts contain the answer to the question, use them. Do not say information is missing if it's present in the contexts.
-
-10. NEVER include phrases like "from [filename]" or "according to [article]" in your answer. Just present the information naturally.
+7. NEVER include phrases like "from [filename]" or "according to [article]" in your answer.
 
 Answer:
 """)
-    
-    prompt = prompt_template.format(graph_context=graph_context, question=query_text)
+
+    prompt = prompt_template.format(combined_context=combined_context, question=query_text)
     # ChatOpenAI expects messages format, so we convert the prompt to messages
     messages = [("human", prompt)]
     response_obj = model.invoke(messages)
     answer = response_obj.content if hasattr(response_obj, 'content') else str(response_obj)
     
-    # Step 5: Build sources from graph results with query-specific ranking
-    sources = []
+    # Step 5: Build sources — vector chunks first, then graph-ranked sources
+    sources: List[Dict] = list(vector_sources)
     seen_sources = set()
     query_lower = query_text.lower()
     query_terms = set(re.findall(r'\b\w+\b', query_lower))

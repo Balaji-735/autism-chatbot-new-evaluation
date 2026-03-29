@@ -258,7 +258,7 @@ async def query(request: QueryRequest):
 
 @app.post("/api/query-graph", response_model=QueryResponse)
 async def query_graph(request: QueryRequest):
-    """Query the Graph RAG system with a question."""
+    """Hybrid RAG: top-3 vector chunks + knowledge graph context, single LLM answer."""
     if not request.question or not request.question.strip():
         raise HTTPException(status_code=400, detail="Question cannot be empty")
 
@@ -268,7 +268,14 @@ async def query_graph(request: QueryRequest):
             raise HTTPException(status_code=503, detail="Graph database is not available. Please ensure Neo4j is running.")
         
         model = get_model()
-        answer, sources = query_graph_rag(request.question.strip(), model, driver)
+        db = get_db()
+        answer, sources = query_graph_rag(
+            request.question.strip(),
+            model,
+            driver,
+            vector_db=db,
+            vector_top_k=3,
+        )
         return QueryResponse(answer=answer, sources=sources)
     except HTTPException:
         raise

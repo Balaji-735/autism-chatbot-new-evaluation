@@ -1,0 +1,2321 @@
+{
+  "vector_rag": {
+    "faithfulness": 0.731,
+    "factual_correctness": 0.94,
+    "context_relevance": 0.8607,
+    "answer_relevance": 0.9483
+  },
+  "graph_rag": {
+    "faithfulness": 0.806,
+    "factual_correctness": 0.97,
+    "context_relevance": 0.918,
+    "answer_relevance": 0.97
+  },
+  "meta": {
+    "test_set": "evaluation/data/autism_qa_test_set.json",
+    "queries_evaluated": 100,
+    "vector_top_k": 5
+  },
+  "per_item": [
+    {
+      "id": "q001",
+      "question": "What is the primary diagnostic criterion for autism spectrum disorder according to DSM-5?",
+      "ground_truth": "Both social communication deficits AND restricted, repetitive behaviors",
+      "vector": {
+        "answer": "According to the provided context, the primary diagnostic criterion for autism spectrum disorder (ASD) according to DSM-5 involves a set of core features covering three main areas: \n\n1. Social interaction\n2. Communication\n3. Restricted, repetitive, or sensory behaviors.\n\nThese features are to be identified by trained clinicians and are considered to be reliably identifiable.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "According to the DSM-5, the primary diagnostic criterion for autism spectrum disorder involves differences in sensory processing, such as hypo- or hyper-sensitivity, and/or reduced or increased sensory exploration of the environment. Additionally, habituation, which is a decreasing response to repeated sensory stimuli, with subsequent recovery when a novel stimulus is presented, is also considered a relevant factor.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      }
+    },
+    {
+      "id": "q002",
+      "question": "Which age range is considered critical for early autism diagnosis?",
+      "ground_truth": "2 to 4 years",
+      "vector": {
+        "answer": "According to the context, a diagnosis of autism can be reliably made at between 2 and 3 years of age.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism diagnosis is considered critical between 2 and 3 years of age. This age range is supported by studies that have shown a diagnosis of autism can be reliably made at this time. However, it's also noted that a diagnosis of the broader autistic spectrum is less reliable at this age than in older children.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q003",
+      "question": "Which of the following is a core symptom of autism spectrum disorder?",
+      "ground_truth": "Impaired social interaction",
+      "vector": {
+        "answer": "According to the context, the two core symptom domains of autism spectrum disorder are:\n\n1. Impaired social-communication\n2. The presence of restricted or repetitive patterns of behaviors and interests.\n\nSo, the correct answer is: Impaired social-communication and the presence of restricted or repetitive patterns of behaviors and interests.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.0
+        }
+      },
+      "graph": {
+        "answer": "The core symptoms of autism spectrum disorder are impaired social-communication and the presence of restricted or repetitive patterns of behaviors and interests.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q004",
+      "question": "What does ADOS stand for?",
+      "ground_truth": "Autism Diagnostic Observation Schedule",
+      "vector": {
+        "answer": "I'm not aware of any information about ADOS in the given context.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      },
+      "graph": {
+        "answer": "ADOS stands for Autism Diagnostic Observation Schedule.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.5,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q005",
+      "question": "Which intervention is most commonly used to improve social skills in children with autism?",
+      "ground_truth": "Behavioral therapy",
+      "vector": {
+        "answer": "Based on the provided context, the intervention most commonly used to improve social skills in children with autism is Social Skills Training (SST) programs. It is mentioned that moderate evidence of benefit exists for social skills training programs.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.67,
+          "answer_relevance": 0.33
+        }
+      },
+      "graph": {
+        "answer": "Early intervention is seen as a priority for children with autism, as it can lead to changes in the individual's availability for learning and increased parent understanding. Early intervention delivered in the preschool years may lead to additional benefits due to increased brain plasticity.\n\nSeveral intervention programs have been developed to improve the behavior and social skills of children with autism, including Lovaas, PECS, TEACCH, and social skills training. These programs aim to teach socially acceptable emotional reactions, communication, and social skills.\n\nA systematic review of studies using computational interventions (CBI) to improve social and emotional skills in individuals with autism spectrum disorder (ASD) reported mixed results, with some studies showing unacceptable outcomes after intervention. However, the review also found that CBI can be just as effective as face-to-face education in improving social and emotional skills.\n\nThe most commonly used intervention to improve social skills in children with autism is social skills training. This is supported by the graph, which states that social skills training is related to autism and is used to treat autism spectrum disorders. The graph also mentions that social skills training is effective in improving social communication outcomes for children with autism spectrum disorder.\n\nIn addition, the graph mentions that early intervention is used to treat autism spectrum disorder, and that intense behavioral intervention is also used to treat autism spectrum disorders. However, social skills training is the most specific and commonly used intervention mentioned in both the graph and the passages.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q006",
+      "question": "Which organization reports that about 1 in 100 children worldwide are diagnosed with autism?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.5,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The 2020 International Society for Autism Research (INSAR) reports that approximately 1 in 59 children aged eight years are diagnosed with autism, as estimated by the Autism and Developmental Disabilities Monitoring (ADDM) Network.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 0.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 0.0
+        }
+      }
+    },
+    {
+      "id": "q007",
+      "question": "Which behavior is considered a restricted and repetitive behavior?",
+      "ground_truth": "Hand flapping",
+      "vector": {
+        "answer": "According to the context, the following behaviors are considered restricted and repetitive behaviors:\n\n1. Hand flapping\n2. Jumping up and down\n3. Spinning car wheels\n4. Watching the same video repeatedly\n5. Repetitive motor movements\n6. Lining up toys\n7. Flipping objects\n8. Echolalia (repeating words or phrases)\n9. Idiosyncratic phrases (using unusual or specific phrases)\n10. Simple motor stereotypies (repetitive movements, such as hand flapping or body rocking)",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Restricted, repetitive behaviors and interests are considered a core diagnostic feature of Autism Spectrum Disorder (ASD). These behaviors can range from engaging in repetitive movements, such as hand flapping, to having an intense preoccupation with highly specific objects or topics.\n\nRestricted, repetitive behaviors and interests are characterized by repetition, rigidity, and invariance, and are often inappropriate in either the place or context in which they arise. They can limit an autistic individual's experience of the varied human activities and are considered a disability.\n\nExamples of restricted, repetitive behaviors and interests include:\n\n- Engaging in repetitive movements, such as hand flapping\n- Having an intense preoccupation with highly specific objects or topics\n- Insistence on sameness\n- Highly restricted, fixed interests\n\nThese behaviors are part of the diagnostic criteria for ASD and are used to assess the severity of the disorder. They can vary in frequency, intensity, variability, and severity, and are often associated with difficulties in social communication and interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q008",
+      "question": "Which population is the primary target for autism early screening programs?",
+      "ground_truth": "Preschool children",
+      "vector": {
+        "answer": "The primary target for autism early screening programs is young children, specifically between the ages of 14 and 24 months.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early screening programs for autism primarily target young children, typically between 14 and 24 months of age. This age range is based on research evaluating the performance of parent-report instruments, such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). \n\nThe effectiveness of these instruments in identifying children with autism at a young age has been a subject of considerable interest, with several studies investigating their performance in universal population-wide testing. However, there are contrasting views on the strength of the evidence for such testing, and research is lacking on the effectiveness of therapeutic interventions in those identified with autism through universal screening.\n\nIn terms of specific age, one study used the CHAT test to screen a total population at the age of 18 months, but the sensitivity of the test was too low (35%) to allow recommendation for use as a screening test for the whole population.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q009",
+      "question": "Which diagnostic manual merged Asperger's Syndrome into Autism Spectrum Disorder?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The diagnostic manual that merged Asperger's Syndrome into Autism Spectrum Disorder is the Diagnostic and Statistical Manual of Mental Disorders (DSM-V), 5th edition, published by the American Psychiatric Association in 2013.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The diagnostic manual that merged Asperger's Syndrome into Autism Spectrum Disorder is the Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5).",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q010",
+      "question": "Early behavioral intervention is most strongly associated with which outcome?",
+      "ground_truth": "Improved adaptive behavior",
+      "vector": {
+        "answer": "According to the context, early behavioral intervention, specifically the Lovaas Method of Applied Behavior Analysis (also known as discrete trial training, DTT), is most strongly associated with a significant improvement in IQ scores and educational functioning in almost 50% of children with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.5,
+          "factual_correctness": 0.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.5
+        }
+      },
+      "graph": {
+        "answer": "Early behavioral intervention is most strongly associated with improved social communication, language, and play skills. This is supported by studies that employed random assignment, pre-registered analyses, independent evaluators, and clearly defined proximal and distal outcomes, which found that behavioral interventions, specifically Early Intensive Behavioral Intervention (EIBI) and related variants, are the most commonly recommended intervention approach for children with Autism Spectrum Disorder (ASD).\n\nThese interventions have been shown to be particularly useful for supporting the development of social communication, language, and play skills, and have been found to be effective in reducing secondary behavioral difficulties. The evidence from Randomized Controlled Trials (RCTs) suggests that NDBIs (Natural Developmental Behavioral Interventions) may be particularly useful for supporting the development of these skills.\n\nIn terms of specific outcomes, early behavioral intervention is associated with improved functional outcomes, including social communication, language, and play skills. It is also associated with reduced symptoms of autism, such as repetitive behaviors, and improved adult outcomes.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q011",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q012",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q013",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q014",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q015",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q016",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q017",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q018",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q019",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q020",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q021",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q022",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q023",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q024",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q025",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q026",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q027",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q028",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q029",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q030",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q031",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q032",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q033",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q034",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q035",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q036",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q037",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q038",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q039",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q040",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q041",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q042",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q043",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q044",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q045",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q046",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q047",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q048",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q049",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q050",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q051",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q052",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q053",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q054",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q055",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q056",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q057",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q058",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q059",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q060",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q061",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q062",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q063",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q064",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q065",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q066",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q067",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q068",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q069",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q070",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q071",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q072",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q073",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q074",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q075",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q076",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q077",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q078",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q079",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q080",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q081",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q082",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q083",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q084",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q085",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q086",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q087",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q088",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q089",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q090",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    },
+    {
+      "id": "q091",
+      "question": "Which tool involves structured observation of social interaction?",
+      "ground_truth": "ADOS",
+      "vector": {
+        "answer": "The Autism Diagnostic Observation Schedule (ADOS) is a tool that involves structured observation of social interaction.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that involves a semi-structured and standardized approach to evaluate social interaction, communication skills, play, and creativity using materials for individuals suspected of having ASD. It consists of four modules, each lasting 30 minutes, tailored to the individual's expressive language level.\n\nThis tool is specifically designed to assess social interaction, among other skills, and is used to evaluate individuals suspected of having Autism Spectrum Disorder (ASD). The ADOS-G is a widely used assessment tool in the field of autism research and diagnosis.\n\nIn addition to the ADOS-G, the Playground Observation of Peer Engagement (POPE) is another tool that involves structured observation of social interaction. The POPE is a measurement tool that investigates playground interactions in children and has been used to classify behavior into pre-assigned categories, including game, joint engagement, and solitary. It has been used to compare autistic and non-autistic children across sex and diagnostic status, and has observed frequent weaving in and out of joint engagement.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q092",
+      "question": "Which symptom reflects difficulty in non-verbal communication?",
+      "ground_truth": "Poor eye contact",
+      "vector": {
+        "answer": "The symptoms that reflect difficulty in non-verbal communication are:\n\n1. Facial expressions\n2. Eye contact\n3. Gestures\n\nThese are mentioned in the context as difficulties that are mutual to both ASD and DCD, and may further complicate differential diagnosis.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Deficits in nonverbal communication behaviors, such as gestures, are a symptom associated with Autism Spectrum Disorder (ASD). This includes difficulties with eye contact, facial expressions, and the capacity to share enjoyment and participate in simple back-and-forth interactions. \n\nIn addition, research suggests that children with ASD may have difficulties with visual face processing, such as identifying the same face with different expressions. These nonverbal communication difficulties are often seen in early development and can be a challenge for individuals with ASD.\n\nThe prevalence of nonverbal communication difficulties in ASD is not explicitly stated in the provided passages, but research indicates that these difficulties are a common symptom of the disorder.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q093",
+      "question": "Which intervention reinforces positive behaviors?",
+      "ground_truth": "Applied Behavior Analysis",
+      "vector": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). According to the context, ABA involves teaching new behaviors by explicit reinforcement.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The intervention that reinforces positive behaviors is ABA (Applied Behavior Analysis). This approach involves teaching new behaviors by explicit reinforcement, where problem behaviors are addressed by analyzing triggers in order to change factors in the environment that are contributing to that behavior.",
+        "scores": {
+          "faithfulness": 1.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q094",
+      "question": "Autism is best described as which type of condition?",
+      "ground_truth": "Neurodevelopmental condition",
+      "vector": {
+        "answer": "Based on the provided context, Autism is best described as a condition that encompasses several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, Pervasive Developmental Disorders-not otherwise specified, Rett syndrome, and Fragile X presenting with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 0.8
+        }
+      },
+      "graph": {
+        "answer": "Autism is best described as a spectrum condition. This is supported by the International Classification of Diseases (ICD), 11th edition, which categorizes Autism Spectrum Disorder (ASD) into five different types based on the presence or absence of functional language and intellectual development. The types include:\n\n- ASD with disorder of intellectual development and with impaired functional language\n- ASD with disorder of intellectual development and with absence of functional language\n- ASD without disorder of intellectual development and with mild or no impairment of functional language\n- ASD with disorder of intellectual development and with mild or no impairment of functional language\n- ASD with other specified characteristics\n\nAdditionally, the Diagnostic and Statistical Manual 5 (DSM-5) uses the term Autistic Spectrum Disorders (ASD) to encompass several potentially distinguishable clinical conditions that share core symptoms, including autism, Asperger syndrome, and Pervasive Developmental Disorders-not otherwise specified.\n\nThe term Autism Spectrum Condition (ASC) is also used to describe the condition, emphasizing its spectrum nature. The condition is characterized by a range of symptoms, including difficulties with social interaction, communication, and repetitive behaviors.\n\nThe prevalence of autism is estimated to be 2 to 4 in 10,000, although this figure is not well-established due to the lack of consensual definitions of diagnosis until recently.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q095",
+      "question": "Which outcome is a goal of early autism intervention programs?",
+      "ground_truth": "Improved communication skills",
+      "vector": {
+        "answer": "According to the context, the outcomes of early autism intervention programs include:\n\n1. Changes in the individual's availability for learning\n2. Increased parent understanding\n3. Improved communication and interaction with others\n4. Reduced challenging behavior\n\nThese outcomes are mentioned as a result of early intervention, which is seen as a priority due to the difficulties young children with autism face in communicating and interacting with others.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early intervention programs for autism aim to improve the individual's availability for learning and increase parent understanding. Key outcomes of such interventions include changes in the individual's social communication skills and behavior, as well as increased parent-child interaction and reduced parent stress. \n\nSpecifically, early intervention programs aim to address the core symptoms of autism, such as difficulties with social communication and interaction, and restricted or repetitive behaviors. These programs often involve intensive behavioral interventions, developmental approaches, and naturalistic developmental behavioral interventions, among others.\n\nResearch has shown that early intervention can lead to significant improvements in social communication outcomes, including increased language skills, improved social interaction, and enhanced adaptive behavior. Additionally, early intervention can also lead to increased parent understanding and reduced parent stress, which is essential for supporting the child's development and well-being.\n\nOverall, the primary goal of early autism intervention programs is to improve the individual's social communication skills, behavior, and overall quality of life, while also supporting the parent-child relationship and reducing parent stress.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q096",
+      "question": "Which manual provides international autism diagnostic criteria?",
+      "ground_truth": "DSM-5",
+      "vector": {
+        "answer": "The DSM-5 manual provides international autism diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.0,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The DSM-IV and DSM-5 provide international autism diagnostic criteria. \n\nThe DSM-IV criteria are mentioned in Passage 2, where it is stated that a child qualifies as autistic if, in addition to having restricted interests and problems with social interactions, he has just one of the following symptoms, which are common among children with Asperger's: difficulty conversing, an inability to engage in make-believe play, or repetitive or unusual use of language.\n\nThe DSM-5 criteria are mentioned in Passage 3, where it is stated that the criteria used to diagnose autism in replacement of quantitative \"social\" and \"repetitive\" criteria include the use of qualitative features combined with the clinical intuition of experts and machine-learning algorithms to differentiate coherent subgroups in today's autism spectrum.\n\nThe DSM-IV and DSM-5 are also mentioned in the graph section, where they are related to autism as diagnostic criteria.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q097",
+      "question": "Which symptom category involves insistence on sameness?",
+      "ground_truth": "Restricted behaviors",
+      "vector": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The symptom category that involves insistence on sameness is associated with Autism Spectrum Disorder (ASD). \n\nInsistence on sameness is a symptom that is related to ASD, as indicated by the knowledge graph, which states that insistence on sameness is associated with autism. This relationship is further supported by the graph paths, which show a cycle of insistence on sameness -> autism -> insistence on sameness.\n\nThe retrieved document passages also provide information on insistence on sameness. Passage 1 mentions that insistence on sameness is a symptom that is often associated with ASD, but it is not a requirement for a diagnosis of SPCD (Social (Pragmatic) Communication Disorder). Passage 3 mentions that insistence on sameness behavior is associated with anxiety symptoms in autism spectrum disorder.\n\nOverall, the evidence from both the knowledge graph and the retrieved document passages suggests that insistence on sameness is a symptom category that is associated with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q098",
+      "question": "Which population benefits most from early autism screening?",
+      "ground_truth": "Children",
+      "vector": {
+        "answer": "Based on the provided context, the population that benefits most from early autism screening appears to be young children, particularly those between 14 and 24 months of age. This is because early identification and intervention can maximize a positive outcome, improve academic or educational outcomes, increase socialization opportunities, and reduce long-term healthcare costs.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Early autism screening benefits young children, particularly those between 14 and 24 months of age. This age group is targeted by parent-report instruments such as the Modified Checklist for Autism in Toddlers (M-CHAT) and the Early Screening of Autistic Traits (ESAT). These tools aim to identify children with autism at a young age, potentially leading to early intervention and improved outcomes.\n\nThe prevalence of autism in the US is currently reported to be 6 \u2013 7 cases per 1000 children. Early identification and intervention can maximize a positive outcome, and population-based screening can help identify children with autism who might not be identified otherwise.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q099",
+      "question": "Which intervention focuses on communication skills?",
+      "ground_truth": "Speech and language therapy",
+      "vector": {
+        "answer": "Based on the provided context, several interventions focus on communication skills, including:\n\n1. TEACCH: Although the summary effect estimated across studies suggests limited evidence to support its effectiveness for improvement of social communication skills.\n2. DIR/Floortime: This is a classically developmental intervention that focuses on social communication and language development.\n3. Hanen models: This is another classically developmental intervention that focuses on social communication and language development.\n4. Social-pragmatic approaches: These developmental approaches are intended to promote social communication and socio-communicational skills.\n5. Discrete Trial Training (DTT): This behavioral intervention focuses on building new repertoires and reducing interfering behaviors, which can include language and communication skills.\n\nThese interventions aim to improve communication skills in individuals with Autism Spectrum Disorder (ASD).",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "Several interventions focus on communication skills. \n\nTEACCH, a classroom-wide intervention, is conceptualized as a comprehensive approach that aims to improve social communication skills, but the available evidence suggests limited support for its effectiveness in this area. \n\nDevelopmental interventions, such as DIR/Floortime and Hanen models, are primarily delivered in everyday routines and focus on typical sequences of social communication and language development. These interventions are categorized as Naturalistic Developmental Behavioral Interventions (NDBIs), which have theoretical underpinnings in both behavioral and developmental theories of learning.\n\nBehavioral interventions early in life are effective for improving social communication and interaction, and reducing problem behaviors, which can be used across the lifespan. Cognitive behavioral therapy and pharmacotherapy can also mitigate emotional and behavioral problems associated with autism spectrum disorder.\n\nThe Autism Diagnostic Observation Schedule-Generic (ADOS-G) is a formal assessment that evaluates social interaction, communication skills, play, and creativity using materials for individuals suspected of having autism spectrum disorder. \n\nEarly social/communication intervention programmes can prevent secondary behavioural difficulties.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 1.0,
+          "answer_relevance": 1.0
+        }
+      }
+    },
+    {
+      "id": "q100",
+      "question": "Which organization provides global autism prevalence data?",
+      "ground_truth": "WHO",
+      "vector": {
+        "answer": "The World Health Organization (WHO) and the Autism and Developmental Disabilities Monitoring (ADDM) Network provide global autism prevalence data.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.9,
+          "answer_relevance": 1.0
+        }
+      },
+      "graph": {
+        "answer": "The Autism and Developmental Disabilities Monitoring Network (ADDM) provides global autism prevalence data. According to the ADDM Network, approximately 1 in 44 children were diagnosed with Autism Spectrum Disorder (ASD) in 2018. This figure is higher than the previous report's predictions, which estimated that 1 in 54 8-year-old children had an ASD diagnosis in 2016. The World Health Organization (WHO) also reports that 1 in 160 children worldwide are diagnosed with autism.",
+        "scores": {
+          "faithfulness": 0.8,
+          "factual_correctness": 1.0,
+          "context_relevance": 0.8,
+          "answer_relevance": 0.9
+        }
+      }
+    }
+  ]
+}
